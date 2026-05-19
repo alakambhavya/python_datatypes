@@ -52,6 +52,6 @@ print(type(bl))
 
 print("........")
 
-set_dt=(2,3,7,6)
+set_dt={2,3,7,6}
 print(set_dt)
 print(type(set_dt))
